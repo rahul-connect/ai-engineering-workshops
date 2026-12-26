@@ -9,6 +9,7 @@ The goal of these workshops is to help developers understand AI engineering conc
 | # | Workshop | Project |
 |---|---|---|
 | 01 | AI Function Calling & Tool Calling: Build AI That Takes Action | [Nova Electronics](./nova-electronics) |
+| 02 | RAG from Scratch: Build AI That Uses Your Knowledge | [TechDesk RAG](./techdesk-rag) |
 
 More workshops and projects will be added over time.
 
